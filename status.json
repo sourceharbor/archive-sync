@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T20:14:06.012341+00:00",
+  "checked_at": "2026-11-29T07:37:54.216394+00:00",
   "repositories": [
     {
       "name": "photocraft",
@@ -94,9 +94,9 @@
     {
       "name": "craft-anything",
       "upstream": "storytold/craft-anything",
-      "state": "unchanged",
-      "updated_refs": 0,
-      "upstream_refs": 292
+      "state": "updated",
+      "updated_refs": 3,
+      "upstream_refs": 294
     },
     {
       "name": "artcraft",
@@ -108,8 +108,8 @@
       "name": "artcraft-services",
       "upstream": "storytold/artcraft-services",
       "state": "updated",
-      "updated_refs": 1,
-      "upstream_refs": 202
+      "updated_refs": 2,
+      "upstream_refs": 203
     },
     {
       "name": "artcraftx",
@@ -234,14 +234,14 @@
       "name": "egui",
       "upstream": "storytold/egui",
       "state": "updated",
-      "updated_refs": 1,
-      "upstream_refs": 11
+      "updated_refs": 4,
+      "upstream_refs": 12
     },
     {
       "name": "winit",
       "upstream": "storytold/winit",
-      "state": "unchanged",
-      "updated_refs": 0,
+      "state": "updated",
+      "updated_refs": 1,
       "upstream_refs": 131
     },
     {
