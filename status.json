@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T02:13:39.771857+00:00",
+  "checked_at": "2026-12-08T18:40:40.050768+00:00",
   "repositories": [
     {
       "name": "photocraft",
@@ -95,8 +95,8 @@
       "name": "craft-anything",
       "upstream": "storytold/craft-anything",
       "state": "updated",
-      "updated_refs": 8,
-      "upstream_refs": 316
+      "updated_refs": 5,
+      "upstream_refs": 319
     },
     {
       "name": "artcraft",
@@ -134,9 +134,8 @@
     {
       "name": "craft-fonts",
       "upstream": "storytold/craft-fonts",
-      "state": "unchanged",
-      "updated_refs": 0,
-      "upstream_refs": 8
+      "state": "failed",
+      "error": "upstream branch diverged; destination preserved"
     },
     {
       "name": "craft-libs",
@@ -159,8 +158,8 @@
     {
       "name": "craft-extensions",
       "upstream": "storytold/craft-extensions",
-      "state": "updated",
-      "updated_refs": 2,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 7
     },
     {
@@ -172,8 +171,8 @@
     {
       "name": "craft-contrib",
       "upstream": "storytold/craft-contrib",
-      "state": "updated",
-      "updated_refs": 7,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 23
     },
     {
@@ -228,29 +227,29 @@
     {
       "name": "font-preview-service",
       "upstream": "storytold/font-preview-service",
-      "state": "updated",
-      "updated_refs": 1,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 5
     },
     {
       "name": "egui",
       "upstream": "storytold/egui",
-      "state": "unchanged",
-      "updated_refs": 0,
-      "upstream_refs": 19
+      "state": "updated",
+      "updated_refs": 2,
+      "upstream_refs": 20
     },
     {
       "name": "winit",
       "upstream": "storytold/winit",
-      "state": "unchanged",
-      "updated_refs": 0,
+      "state": "updated",
+      "updated_refs": 1,
       "upstream_refs": 135
     },
     {
       "name": "winprint.rs",
       "upstream": "storytold/winprint.rs",
-      "state": "updated",
-      "updated_refs": 2,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 18
     }
   ]
