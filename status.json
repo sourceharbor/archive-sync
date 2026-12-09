@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T18:40:40.050768+00:00",
+  "checked_at": "2026-12-09T11:36:37.015478+00:00",
   "repositories": [
     {
       "name": "photocraft",
@@ -76,8 +76,9 @@
     {
       "name": "deckcraft",
       "upstream": "storytold/deckcraft",
-      "state": "failed",
-      "error": "upstream branch diverged; destination preserved"
+      "state": "updated",
+      "updated_refs": 42,
+      "upstream_refs": 181
     },
     {
       "name": "cadcraft",
@@ -95,7 +96,7 @@
       "name": "craft-anything",
       "upstream": "storytold/craft-anything",
       "state": "updated",
-      "updated_refs": 5,
+      "updated_refs": 1,
       "upstream_refs": 319
     },
     {
@@ -108,8 +109,8 @@
       "name": "artcraft-services",
       "upstream": "storytold/artcraft-services",
       "state": "updated",
-      "updated_refs": 2,
-      "upstream_refs": 216
+      "updated_refs": 4,
+      "upstream_refs": 218
     },
     {
       "name": "artcraftx",
@@ -165,15 +166,16 @@
     {
       "name": "craft-i18n",
       "upstream": "storytold/craft-i18n",
-      "state": "failed",
-      "error": "upstream branch diverged; destination preserved"
+      "state": "updated",
+      "updated_refs": 5,
+      "upstream_refs": 18
     },
     {
       "name": "craft-contrib",
       "upstream": "storytold/craft-contrib",
-      "state": "unchanged",
-      "updated_refs": 0,
-      "upstream_refs": 23
+      "state": "updated",
+      "updated_refs": 2,
+      "upstream_refs": 25
     },
     {
       "name": "craft-skills",
@@ -227,22 +229,22 @@
     {
       "name": "font-preview-service",
       "upstream": "storytold/font-preview-service",
-      "state": "unchanged",
-      "updated_refs": 0,
+      "state": "updated",
+      "updated_refs": 1,
       "upstream_refs": 5
     },
     {
       "name": "egui",
       "upstream": "storytold/egui",
       "state": "updated",
-      "updated_refs": 2,
+      "updated_refs": 1,
       "upstream_refs": 20
     },
     {
       "name": "winit",
       "upstream": "storytold/winit",
-      "state": "updated",
-      "updated_refs": 1,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 135
     },
     {
