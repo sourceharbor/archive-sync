@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T11:36:37.015478+00:00",
+  "checked_at": "2026-12-10T03:14:47.521730+00:00",
   "repositories": [
     {
       "name": "photocraft",
@@ -77,8 +77,8 @@
       "name": "deckcraft",
       "upstream": "storytold/deckcraft",
       "state": "updated",
-      "updated_refs": 42,
-      "upstream_refs": 181
+      "updated_refs": 3,
+      "upstream_refs": 180
     },
     {
       "name": "cadcraft",
@@ -96,8 +96,8 @@
       "name": "craft-anything",
       "upstream": "storytold/craft-anything",
       "state": "updated",
-      "updated_refs": 1,
-      "upstream_refs": 319
+      "updated_refs": 9,
+      "upstream_refs": 326
     },
     {
       "name": "artcraft",
@@ -109,8 +109,8 @@
       "name": "artcraft-services",
       "upstream": "storytold/artcraft-services",
       "state": "updated",
-      "updated_refs": 4,
-      "upstream_refs": 218
+      "updated_refs": 3,
+      "upstream_refs": 219
     },
     {
       "name": "artcraftx",
@@ -167,15 +167,15 @@
       "name": "craft-i18n",
       "upstream": "storytold/craft-i18n",
       "state": "updated",
-      "updated_refs": 5,
+      "updated_refs": 2,
       "upstream_refs": 18
     },
     {
       "name": "craft-contrib",
       "upstream": "storytold/craft-contrib",
       "state": "updated",
-      "updated_refs": 2,
-      "upstream_refs": 25
+      "updated_refs": 5,
+      "upstream_refs": 26
     },
     {
       "name": "craft-skills",
@@ -229,8 +229,8 @@
     {
       "name": "font-preview-service",
       "upstream": "storytold/font-preview-service",
-      "state": "updated",
-      "updated_refs": 1,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 5
     },
     {
