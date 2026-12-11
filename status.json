@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T22:58:37.978295+00:00",
+  "checked_at": "2026-12-11T15:18:25.708102+00:00",
   "repositories": [
     {
       "name": "photocraft",
@@ -95,8 +95,8 @@
       "name": "craft-anything",
       "upstream": "storytold/craft-anything",
       "state": "updated",
-      "updated_refs": 7,
-      "upstream_refs": 331
+      "updated_refs": 4,
+      "upstream_refs": 334
     },
     {
       "name": "artcraft",
@@ -108,8 +108,8 @@
       "name": "artcraft-services",
       "upstream": "storytold/artcraft-services",
       "state": "updated",
-      "updated_refs": 12,
-      "upstream_refs": 228
+      "updated_refs": 10,
+      "upstream_refs": 230
     },
     {
       "name": "artcraftx",
@@ -171,8 +171,8 @@
     {
       "name": "craft-contrib",
       "upstream": "storytold/craft-contrib",
-      "state": "updated",
-      "updated_refs": 1,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 26
     },
     {
@@ -227,29 +227,29 @@
     {
       "name": "font-preview-service",
       "upstream": "storytold/font-preview-service",
-      "state": "updated",
-      "updated_refs": 1,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 5
     },
     {
       "name": "egui",
       "upstream": "storytold/egui",
-      "state": "updated",
-      "updated_refs": 1,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 20
     },
     {
       "name": "winit",
       "upstream": "storytold/winit",
       "state": "updated",
-      "updated_refs": 2,
+      "updated_refs": 1,
       "upstream_refs": 136
     },
     {
       "name": "winprint.rs",
       "upstream": "storytold/winprint.rs",
-      "state": "updated",
-      "updated_refs": 1,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 18
     }
   ]
