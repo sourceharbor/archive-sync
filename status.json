@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T15:18:25.708102+00:00",
+  "checked_at": "2026-12-12T09:42:24.265279+00:00",
   "repositories": [
     {
       "name": "photocraft",
@@ -95,8 +95,8 @@
       "name": "craft-anything",
       "upstream": "storytold/craft-anything",
       "state": "updated",
-      "updated_refs": 4,
-      "upstream_refs": 334
+      "updated_refs": 10,
+      "upstream_refs": 342
     },
     {
       "name": "artcraft",
@@ -107,9 +107,8 @@
     {
       "name": "artcraft-services",
       "upstream": "storytold/artcraft-services",
-      "state": "updated",
-      "updated_refs": 10,
-      "upstream_refs": 230
+      "state": "failed",
+      "error": "upstream branch diverged; destination preserved"
     },
     {
       "name": "artcraftx",
@@ -171,8 +170,8 @@
     {
       "name": "craft-contrib",
       "upstream": "storytold/craft-contrib",
-      "state": "unchanged",
-      "updated_refs": 0,
+      "state": "updated",
+      "updated_refs": 4,
       "upstream_refs": 26
     },
     {
@@ -199,8 +198,8 @@
     {
       "name": "photocraft-corpus",
       "upstream": "storytold/photocraft-corpus",
-      "state": "unchanged",
-      "updated_refs": 0,
+      "state": "updated",
+      "updated_refs": 1,
       "upstream_refs": 4
     },
     {
@@ -234,9 +233,8 @@
     {
       "name": "egui",
       "upstream": "storytold/egui",
-      "state": "unchanged",
-      "updated_refs": 0,
-      "upstream_refs": 20
+      "state": "failed",
+      "error": "upstream branch diverged; destination preserved"
     },
     {
       "name": "winit",
