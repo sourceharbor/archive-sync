@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T21:51:06.494106+00:00",
+  "checked_at": "2026-12-14T14:23:29.120548+00:00",
   "repositories": [
     {
       "name": "photocraft",
@@ -96,7 +96,7 @@
       "upstream": "storytold/craft-anything",
       "state": "updated",
       "updated_refs": 1,
-      "upstream_refs": 342
+      "upstream_refs": 343
     },
     {
       "name": "artcraft",
@@ -126,8 +126,8 @@
     {
       "name": "craft-launcher-assets",
       "upstream": "storytold/craft-launcher-assets",
-      "state": "updated",
-      "updated_refs": 1,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 4
     },
     {
@@ -164,8 +164,9 @@
     {
       "name": "craft-i18n",
       "upstream": "storytold/craft-i18n",
-      "state": "failed",
-      "error": "upstream branch diverged; destination preserved"
+      "state": "updated",
+      "updated_refs": 5,
+      "upstream_refs": 19
     },
     {
       "name": "craft-contrib",
@@ -226,8 +227,8 @@
     {
       "name": "font-preview-service",
       "upstream": "storytold/font-preview-service",
-      "state": "unchanged",
-      "updated_refs": 0,
+      "state": "updated",
+      "updated_refs": 1,
       "upstream_refs": 5
     },
     {
@@ -246,8 +247,8 @@
     {
       "name": "winprint.rs",
       "upstream": "storytold/winprint.rs",
-      "state": "updated",
-      "updated_refs": 1,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 18
     }
   ]
