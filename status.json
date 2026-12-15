@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T14:23:29.120548+00:00",
+  "checked_at": "2026-12-15T14:04:05.804786+00:00",
   "repositories": [
     {
       "name": "photocraft",
@@ -95,8 +95,8 @@
       "name": "craft-anything",
       "upstream": "storytold/craft-anything",
       "state": "updated",
-      "updated_refs": 1,
-      "upstream_refs": 343
+      "updated_refs": 3,
+      "upstream_refs": 345
     },
     {
       "name": "artcraft",
@@ -164,15 +164,14 @@
     {
       "name": "craft-i18n",
       "upstream": "storytold/craft-i18n",
-      "state": "updated",
-      "updated_refs": 5,
-      "upstream_refs": 19
+      "state": "failed",
+      "error": "upstream branch diverged; destination preserved"
     },
     {
       "name": "craft-contrib",
       "upstream": "storytold/craft-contrib",
-      "state": "unchanged",
-      "updated_refs": 0,
+      "state": "updated",
+      "updated_refs": 1,
       "upstream_refs": 26
     },
     {
