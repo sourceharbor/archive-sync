@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T06:01:22.137609+00:00",
+  "checked_at": "2026-12-17T13:20:00.115606+00:00",
   "repositories": [
     {
       "name": "photocraft",
@@ -95,8 +95,8 @@
       "name": "craft-anything",
       "upstream": "storytold/craft-anything",
       "state": "updated",
-      "updated_refs": 6,
-      "upstream_refs": 348
+      "updated_refs": 5,
+      "upstream_refs": 351
     },
     {
       "name": "artcraft",
@@ -245,8 +245,8 @@
     {
       "name": "winprint.rs",
       "upstream": "storytold/winprint.rs",
-      "state": "updated",
-      "updated_refs": 1,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 18
     }
   ]
