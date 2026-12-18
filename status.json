@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T22:12:23.307466+00:00",
+  "checked_at": "2026-12-18T05:31:50.213510+00:00",
   "repositories": [
     {
       "name": "photocraft",
@@ -96,7 +96,7 @@
       "upstream": "storytold/craft-anything",
       "state": "updated",
       "updated_refs": 1,
-      "upstream_refs": 351
+      "upstream_refs": 352
     },
     {
       "name": "artcraft",
@@ -184,8 +184,8 @@
     {
       "name": "craft-repo-status-app",
       "upstream": "storytold/craft-repo-status-app",
-      "state": "unchanged",
-      "updated_refs": 0,
+      "state": "updated",
+      "updated_refs": 1,
       "upstream_refs": 8
     },
     {
@@ -238,8 +238,8 @@
     {
       "name": "winit",
       "upstream": "storytold/winit",
-      "state": "updated",
-      "updated_refs": 1,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 136
     },
     {
