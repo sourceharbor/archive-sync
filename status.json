@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T12:25:11.306283+00:00",
+  "checked_at": "2026-12-19T21:26:39.594542+00:00",
   "repositories": [
     {
       "name": "photocraft",
@@ -169,9 +169,9 @@
     {
       "name": "craft-contrib",
       "upstream": "storytold/craft-contrib",
-      "state": "unchanged",
-      "updated_refs": 0,
-      "upstream_refs": 26
+      "state": "updated",
+      "updated_refs": 1,
+      "upstream_refs": 27
     },
     {
       "name": "craft-skills",
