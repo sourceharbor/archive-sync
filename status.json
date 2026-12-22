@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T15:40:07.157913+00:00",
+  "checked_at": "2026-12-22T00:44:57.540747+00:00",
   "repositories": [
     {
       "name": "photocraft",
@@ -125,8 +125,8 @@
     {
       "name": "craft-launcher-assets",
       "upstream": "storytold/craft-launcher-assets",
-      "state": "unchanged",
-      "updated_refs": 0,
+      "state": "updated",
+      "updated_refs": 1,
       "upstream_refs": 4
     },
     {
@@ -169,8 +169,8 @@
     {
       "name": "craft-contrib",
       "upstream": "storytold/craft-contrib",
-      "state": "updated",
-      "updated_refs": 1,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 28
     },
     {
