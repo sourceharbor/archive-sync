@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T23:14:47.074391+00:00",
+  "checked_at": "2026-12-23T06:10:48.663396+00:00",
   "repositories": [
     {
       "name": "photocraft",
@@ -125,8 +125,8 @@
     {
       "name": "craft-launcher-assets",
       "upstream": "storytold/craft-launcher-assets",
-      "state": "updated",
-      "updated_refs": 1,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 4
     },
     {
@@ -237,8 +237,8 @@
     {
       "name": "winit",
       "upstream": "storytold/winit",
-      "state": "updated",
-      "updated_refs": 1,
+      "state": "unchanged",
+      "updated_refs": 0,
       "upstream_refs": 136
     },
     {
