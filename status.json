@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T13:20:34.521927+00:00",
+  "checked_at": "2026-12-26T21:58:26.875557+00:00",
   "repositories": [
     {
       "name": "photocraft",
@@ -236,8 +236,8 @@
     {
       "name": "winit",
       "upstream": "storytold/winit",
-      "state": "unchanged",
-      "updated_refs": 0,
+      "state": "updated",
+      "updated_refs": 1,
       "upstream_refs": 136
     },
     {
