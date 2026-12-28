@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T22:24:19.863520+00:00",
+  "checked_at": "2026-12-28T06:50:42.796616+00:00",
   "repositories": [
     {
       "name": "photocraft",
@@ -243,8 +243,8 @@
     {
       "name": "winprint.rs",
       "upstream": "storytold/winprint.rs",
-      "state": "unchanged",
-      "updated_refs": 0,
+      "state": "updated",
+      "updated_refs": 1,
       "upstream_refs": 18
     }
   ]
